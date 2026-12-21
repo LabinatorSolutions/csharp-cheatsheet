@@ -40,7 +40,7 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "3.10.2",
-    "rumdl": "^0.4.1",
+    "rumdl": "^0.4.3",
     "typescript": "^7.1.2"
   },
   "browserslist": {
