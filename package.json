@@ -63,6 +63,7 @@
     "css-minimizer-webpack-plugin": "^8.0.0",
     "tinypool": "^2.2.0",
     "webpack-dev-server": "^6.0.0",
-    "css-what": "^8.1.0"
+    "css-what": "^8.1.0",
+    "parse5": "^8.1.1"
   }
 }
